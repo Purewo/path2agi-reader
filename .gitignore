@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+package-lock.json
+package.json
+
+# Source data (already compiled into path2agi-data.js)
+Path2AGI/
+
+# Development files
+deploy.js
+vite.config.js
+server.log
+
+# Archives
+*.zip
+
+# Misc
+.DS_Store
+Thumbs.db
